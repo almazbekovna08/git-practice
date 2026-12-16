@@ -3,5 +3,6 @@ def greet(name):
     return f"Hello, {name}!"
 
 
-print('Hello, class!')
+print('Hello, world!')
+
 
